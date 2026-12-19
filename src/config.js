@@ -3,7 +3,7 @@ export const profile = {
   name: "Muskan",
   role: "QA Engineer",
   location: "India",
-  email: "mailto:muskansharma5896@gmail.com",
+  email: "muskansharma5896@gmail.com",
   phone: "+91 7206944701",
   linkedin: "https://www.linkedin.com/in/muskan-sharma-5073bb365/?isSelfProfile=true",
   github: "https://github.com/muskansharmaQAAutomation",
@@ -15,42 +15,22 @@ export const profile = {
 export const projects = [
   {
     number: "01",
-    category: "MANUAL + AUTOMATION",
-    title: "OrangeHRM QA & Playwright Framework",
-    description:
-      "Hands-on testing and end-to-end automation of key HR workflows, with structured scenarios, negative cases, reusable page objects, assertions and execution reporting.",
-    tags: ["Playwright", "TypeScript", "Manual QA", "POM", "Regression"],
-    stats: ["Login & navigation", "PIM workflows", "Cross-browser"],
-    github: "https://github.com/muskansharmaQAAutomation/orangehrm-playwright-framework",
-    report: "#",
-    details: {
-      objective:
-        "Validate important OrangeHRM workflows and turn stable regression scenarios into maintainable Playwright tests.",
-      scope: [
-        "Authentication",
-        "Dashboard & navigation",
-        "PIM / employee workflows",
-        "Negative scenarios",
-        "Regression checks",
-        "Cross-browser execution"
-      ],
-      deliverables: [
-        "Test scenarios and cases",
-        "Bug documentation",
-        "Playwright page objects",
-        "Assertions and reusable test flows",
-        "Execution screenshots/reports"
-      ]
-    }
-  },
-  {
-    number: "02",
     category: "E2E AUTOMATION",
-    title: "E-Commerce Playwright Automation",
+    title: "E-Commerce Playwright Automation Framework",
     description:
       "A reusable Playwright + TypeScript automation project focused on realistic customer journeys and repeatable end-to-end regression coverage.",
-    tags: ["Playwright", "TypeScript", "E2E", "Automation", "Test Reports"],
-    stats: ["Reusable framework", "Critical user flows", "Regression-ready"],
+    tags: [
+      "Playwright",
+      "TypeScript",
+      "E2E",
+      "Automation",
+      "Test Reports",
+    ],
+    stats: [
+      "Reusable framework",
+      "Critical user flows",
+      "Regression-ready",
+    ],
     github: "https://github.com/muskansharmaQAAutomation/playwright-automation-framework",
     report: "#",
     details: {
@@ -62,26 +42,79 @@ export const projects = [
         "Product interaction",
         "Cart workflows",
         "Checkout-related flows",
-        "Negative and edge cases"
+        "Negative and edge cases",
       ],
       deliverables: [
         "Reusable page objects",
         "Test data and assertions",
         "Stable locators",
         "Execution reporting",
-        "GitHub documentation"
-      ]
-    }
+        "GitHub documentation",
+      ],
+    },
   },
+
+  {
+    number: "02",
+    category: "MANUAL + AUTOMATION",
+    title: "OrangeHRM QA & Playwright Framework",
+    description:
+      "Hands-on testing and end-to-end automation of key HR workflows, with structured scenarios, negative cases, reusable page objects, assertions and execution reporting.",
+    tags: [
+      "Playwright",
+      "TypeScript",
+      "Manual QA",
+      "POM",
+      "Regression",
+    ],
+    stats: [
+      "Login & navigation",
+      "PIM workflows",
+      "Cross-browser",
+    ],
+    github:
+      "https://github.com/muskansharmaQAAutomation/orangehrm-playwright-framework",
+    report: "#",
+    details: {
+      objective:
+        "Validate important OrangeHRM workflows and turn stable regression scenarios into maintainable Playwright tests.",
+      scope: [
+        "Authentication",
+        "Dashboard & navigation",
+        "PIM / employee workflows",
+        "Negative scenarios",
+        "Regression checks",
+        "Cross-browser execution",
+      ],
+      deliverables: [
+        "Test scenarios and cases",
+        "Bug documentation",
+        "Playwright page objects",
+        "Assertions and reusable test flows",
+        "Execution screenshots/reports",
+      ],
+    },
+  },
+
   {
     number: "03",
     category: "MANUAL TESTING",
     title: "Web Application Manual QA",
     description:
       "Manual testing practice focused on functional, regression, exploratory and negative testing with clear test cases and reproducible defect reports.",
-    tags: ["Functional", "Regression", "Exploratory", "Negative", "Bug Reporting"],
-    stats: ["Scenario design", "Defect analysis", "Regression"],
-    github: "#",
+    tags: [
+      "Functional",
+      "Regression",
+      "Exploratory",
+      "Negative",
+      "Bug Reporting",
+    ],
+    stats: [
+      "Scenario design",
+      "Defect analysis",
+      "Regression",
+    ],
+    github: "https://github.com/muskansharmaQAAutomation/manual-testing-portfolio",
     report: "#",
     details: {
       objective:
@@ -92,45 +125,56 @@ export const projects = [
         "Boundary and edge-case thinking",
         "Regression testing",
         "Exploratory testing",
-        "Defect reproduction"
+        "Defect reproduction",
       ],
       deliverables: [
         "Structured test cases",
         "Expected vs actual results",
         "Severity / priority thinking",
         "Screenshots and evidence",
-        "Regression checklist"
-      ]
-    }
+        "Regression checklist",
+      ],
+    },
   },
+
   {
     number: "04",
-    category: "AI + QA · UPCOMING OCT 2026",
+    category: "AI + QA",
     title: "AI-Assisted Test Case Generator",
     description:
-      "An upcoming QA project that will analyze software requirements, generate structured test cases, evaluate coverage and identify missing scenarios and automation suitability.",
-    tags: ["AI + QA", "Requirements", "Test Cases", "Quality Evaluation", "Playwright"],
-    stats: ["Planned for Oct 2026", "Requirement analysis", "Quality scoring"],
-    github: "#",
+      "An in-progress QA project that uses AI to analyze software requirements, generate structured test cases, evaluate test-case quality and coverage, and identify missing scenarios and automation suitability.",
+    tags: [
+      "AI + QA",
+      "Requirements",
+      "Test Cases",
+      "Quality Evaluation",
+      "Playwright",
+    ],
+    stats: [
+      "Requirement analysis",
+      "Quality scoring",
+    ],
+    github:
+      "https://github.com/muskansharmaQAAutomation/ai-assisted-test-case-system",
     report: "#",
     details: {
       objective:
-        "Build a QA-focused application that helps transform requirements into useful, reviewable test assets.",
+        "Develop a QA-focused application that helps transform software requirements into useful, reviewable test assets while exploring practical applications of AI in software testing.",
       scope: [
         "Requirement analysis",
         "Structured test-case generation",
         "Coverage analysis",
         "Missing scenario detection",
         "Duplicate / hallucination checks",
-        "Automation suitability"
+        "Automation suitability",
       ],
       deliverables: [
         "Web interface",
         "Structured test-case output",
         "Quality evaluation",
         "Coverage insights",
-        "Playwright code generation"
-      ]
-    }
-  }
+        "Playwright code generation",
+      ],
+    },
+  },
 ];
